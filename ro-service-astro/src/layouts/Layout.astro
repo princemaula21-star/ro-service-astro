@@ -10,7 +10,6 @@ import '../styles/global.css';
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="theme-color" content="#1e3a8a" />
 		
-		<!-- Primary Meta Tags -->
 		<title>Rofix Service | Expert RO Repair & Service Center in Bangalore</title>
 		<meta name="title" content="Rofix Service | Expert RO Repair & Service Center in Bangalore" />
 		<meta name="description" content="Rofix Service - Trusted RO repair and service center in Bangalore. Same-day doorstep service, genuine parts, certified technicians. Call +91-8050605180" />
@@ -19,38 +18,21 @@ import '../styles/global.css';
 		<meta name="language" content="English" />
 		<meta name="author" content="Rofix Service" />
 
-		<!-- Open Graph / Facebook -->
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content="https://rofixservice.co.in/" />
 		<meta property="og:title" content="Rofix Service | Expert RO Repair & Service in Bangalore" />
 		<meta property="og:description" content="Same-day doorstep RO service in Bangalore. Certified technicians, genuine parts, 90-day warranty." />
 		<meta property="og:site_name" content="Rofix Service" />
 
-		<!-- Twitter -->
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content="Rofix Service | Expert RO Repair in Bangalore" />
 		<meta name="twitter:description" content="Same-day doorstep RO service in Bangalore." />
 
-		<!-- Favicon -->
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-		<!-- Preconnect for speed -->
 		<link rel="preconnect" href="https://formsubmit.co" />
 		<link rel="dns-prefetch" href="https://formsubmit.co" />
-
-		<!-- Canonical -->
 		<link rel="canonical" href={Astro.url} />
 
-		<!-- ✅ Google Ads Tag -->
-		<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=AW-620206695"></script>
-		<script is:inline>
-			window.dataLayer = window.dataLayer || [];
-			function gtag(){dataLayer.push(arguments);}
-			gtag('js', new Date());
-			gtag('config', 'AW-620206695');
-		</script>
-
-		<!-- LocalBusiness Schema -->
 		<script type="application/ld+json" set:html={JSON.stringify({
 			"@context": "https://schema.org",
 			"@type": "LocalBusiness",
@@ -77,48 +59,5 @@ import '../styles/global.css';
 		<Header />
 		<slot />
 		<FloatingButtons />
-
-		<!-- ✅ Click-to-Call Conversion Function (GLOBAL) -->
-		<script is:inline>
-			function gtag_report_conversion(url) {
-				var callback = function () {
-					if (typeof(url) != 'undefined') {
-						window.location = url;
-					}
-				};
-				gtag('event', 'conversion', {
-					'send_to': 'AW-620206695/KMMWCKzkj7YdEOe03qcC',
-					'value': 1.0,
-					'currency': 'INR',
-					'event_callback': callback
-				});
-				return false;
-			}
-
-			// Saare tel: links ko auto-track karein (event delegation)
-			document.addEventListener('click', function(e) {
-				const callLink = e.target.closest('a[href^="tel:"]');
-				if (callLink) {
-					e.preventDefault();
-					gtag_report_conversion(callLink.href);
-				}
-			});
-		</script>
-
-		<!-- ✅ TraceMyIP Visitor Tracking -->
-		<!-- Start: Copyright 2026 TraceMyIP.org Service Code (152556-11112026)- DO NOT MODIFY //-->
-		<div id="elemID031021" style="line-height:16px;text-align:center;z-index:100000;">
-			<script is:inline async type="text/javascript" src="//s3.tracemyip.org/vLg/lgUrl.php?pidnVar2=77661&prtVar2=1&stlVar2=1202&rgtype=4684NR-IPIB&scvVar2=12&gustVarS=3&gustVarU=55207&gustVarM=2"></script>
-			<div><a href="https://www.tracemyip.org/pv1-3-55207-2">web visits stats</a></div>
-			<noscript>
-				<div>
-					<a href="https://www.tracemyip.org/pv1-3-55207-2">
-						<img src="//s3.tracemyip.org/vLg/1202/4684NR-IPIB/77661/1/12/ans/" alt="Returning Visitor Tracker by TraceMyIP" referrerpolicy="no-referrer-when-downgrade" style="border:0px;" />
-					</a>
-				</div>
-			</noscript>
-		</div>
-		<!-- End: TraceMyIP.org Service Code //-->
-
 	</body>
 </html>
